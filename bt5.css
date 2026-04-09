@@ -1,0 +1,9 @@
+* {
+  margin: 0;
+  padding: 0;;
+}
+.text-chocolate{
+  color: chocolate
+}
+.background-color-blue{background-color: bisque;
+ border-style:double;border-color: chocolate;}
